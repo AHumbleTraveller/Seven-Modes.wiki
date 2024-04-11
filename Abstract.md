@@ -1,5 +1,3 @@
-# Abstract
-
 What is intelligence? In Simon and Binets’ 1916 paper, ‘Intelligence and its measurements,’ they elucidate us by providing the following: ‘That intelligence is one’s ability to adapt to one’s environment.’ But what does this mean, and what are the mechanisms that allow for such adaptability? 
 
 This question has long been the foundation which underlies many a field, be it machine intelligence and its ability to interpret novel information, or biological systems and the means by which they adapt to a changing and uncaring environment. 
