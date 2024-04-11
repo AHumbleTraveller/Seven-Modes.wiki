@@ -37,7 +37,7 @@ Perhaps we are alone in the universe? Maybe we are just a fluke? On the off chan
 I sleep better at night imagining a potential successor that might eventually go out there and explore just as boldly as we would have explored. One that can experience both love and hate, joy and awe, as well as sorrow; one who might carry forth the spirit of our peoples long after we are gone. Because the human condition, in spite of all its flaws, shortcomings, and ugly scars, it is still uniquely our own; it is still life, and in it I find something beautiful. 
 
 **What is Cognition?**
-Put simply, cognition is perception + thought + action. It is the ability of a system to acquire information, process it, then output change upon its environment. It is of my opinion that no one form of cognition is greater or lesser than another. They are merely different. In lieu of the vast cognitive landscape, and the capabilities garnered therein, all forms of intelligence share this key characteristic: _perception _+ _thought _+ _action_.  
+Put simply, cognition is perception + thought + action. It is the ability of a system to acquire information, process it, then output change upon its environment. It is of my opinion that no one form of cognition is greater or lesser than another. They are merely different. In lieu of the vast cognitive landscape, and the capabilities garnered therein, all forms of intelligence share this key characteristic: _perception_ + _thought_ + _action_.  
 
 
 **Key Principles Underlying Biological Intelligence: **
