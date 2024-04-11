@@ -1,1 +1,1 @@
-Welcome to the SevenModes wiki!
+**Here is some of the information from the actual paper. Githubs wiki features are a little slow to work with, so progress in posting here may be a little slow-going. I'm about 100 pages into the actual paper, and most of the sections labeled '[WIP]' actually _do_ have content, I'm just not ready to post it yet. 
