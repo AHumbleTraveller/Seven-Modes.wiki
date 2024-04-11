@@ -1,1 +1,3 @@
 **Here is some of the information from the actual paper. Githubs wiki features are a little slow to work with, so progress in posting here may be a little slow-going. I'm about 100 pages into the actual paper, and most of the sections labeled '[WIP]' actually _do_ have content, I'm just not ready to post it yet. 
+
+**Some of the images will be out of date (and possibly incorrect). When going into the wiki, be mindful of this.
