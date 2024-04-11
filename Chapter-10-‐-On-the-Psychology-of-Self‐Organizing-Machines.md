@@ -30,5 +30,11 @@ _[section on the differences and similarities between attention and imagination,
 ### On Social Cognition (Ti/Te and Fi/Fe)
 _[section on the push-pull mechanics between thought and feeling, both within the context of individual assessment, as well as against group consensus]_
 
+![adversarynet](https://github.com/AHumbleTraveller/SevenModes/assets/166728438/262593a0-1cba-4afa-8d9f-7b1fa4163505)
+Ti-Te Filtering
+
+
+
+
 ## The Machine Persona
 _[A recap on the cognitive functions mappings to the Seven Modes Framework, with some readded detail from Part I. After this, theres a machine-persona chart of the 16 common personality types, a further breakdown of what the framework means in context to those types, as well as other real-world implications.]_
