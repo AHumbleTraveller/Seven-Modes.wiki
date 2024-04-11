@@ -89,7 +89,7 @@ Lastly, as students of neuroscience read through this they may be taken aback to
 
 # The Systems and their Working Definitions: 
 
-### Compute Surface:
+### Compute Surface
 Possessing an awareness of transitory memory means having the ability to perceive and act upon one’s environmental stimuli. To do this, you need a decentralized network of general-purpose compute resources, highly networked, whereby each member is able to receive input, store model data, and output change upon its given environment. 
 
 
@@ -99,7 +99,7 @@ Possessing an awareness of transitory memory means having the ability to perceiv
 **Biological Homologue:**
 Broadly speaking, when talking about compute space within a human we are referring to the neocortex. However, should we wish to be more specific, we would draw our attention onto the neocortical column (which itself serves as the basic functional unit of the neocortex). The neocortical column is to the neocortex as the transformer is to an LLM.  
 
-### Data Archival Schema: 
+### Data Archival Schema 
 Within the context of this compound architecture (hereby referred to as the Seven Modes Architecture), learning may be achieved in one of two ways: (1) autonomically through a means of composite backpropagation at the Compute Surface level, or (2), deliberately, in a temporally-structured, linear fashion. This latter option is not dissimilar from a form of discrete supervised training (whereas the former is akin to continuous unsupervised methods).
 
 
@@ -110,7 +110,7 @@ Within the context of this compound architecture (hereby referred to as the Seve
 The Trisynaptic Circuit; more specifically: the entorhinal cortex, the dentate gyrus, the subiculum, and the hippocampus proper (with particular focus on CA1 and CA3). 
 
 
-### Attentional Guidance System (AGS): 
+### Attentional Guidance System (AGS) 
 For every cortico-cortical connection there exists a cortico-thalamic-cortical connection, such that the thalamus may serve as a mediator for all neocortical signaling.
 
 
@@ -121,7 +121,7 @@ The thalamus (with special focus on the pulvinar, as well as the superior collic
 
 
 
-### Federated Locus of Control (FLC): 
+### Federated Locus of Control (FLC) 
 The FLC (pronounced ‘fleece’) of a compound system is that underlying component which provides a means of goal-generation, thereby governing higher-order resources.
 
 
@@ -133,7 +133,7 @@ Several structures within the broader limbic system, but most notably: the hypot
 
 
 
-### Goal-directed Subroutine: 
+### Goal-directed Subroutine 
 While the compute surface is largely autonomic, there are a number of intelligent algorithms which live upon and work its topology.   
 
 
@@ -144,7 +144,7 @@ While the compute surface is largely autonomic, there are a number of intelligen
 The Central Executive Network (CEN) - also known as the frontoparietal network. 
 
 
-### Memory-tuning Subroutine:
+### Memory-tuning Subroutine
 As previously mentioned, there exist two intelligent algorithms embedded within the global compute space. The Goal-directed subroutine becomes active at time of inference, whereas the Memory-tuning subroutine is active at time of rest. 
 
 
@@ -155,7 +155,7 @@ Therefore, **System [6]** represents a resting-state manifold learner. As a mani
 The Default Mode Network (DMN). 
 
 
-### Scalability of Intelligent Systems: 
+### Capacity for Agential Collaboration 
 This last system is among the most complex and widest spanning of all the top-level structures. The purpose for external communication (aka scalability) is to communicate behavioral states between agents and to partake in distributed computation. In tandem, these two things allow for a kind of inter-cognitive synchronicity, allowing its members to form together, thereby creating a network of systems.
 
 
