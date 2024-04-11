@@ -1,3 +1,4 @@
+# Introductory Notes
 **About the Author:**
 [This will be a brief history of myself. I feel it's important that the reader have an understanding of where the author comes from, as it might illuminate any bias hidden to me. To be included later.]
 
