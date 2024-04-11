@@ -46,3 +46,42 @@ When comparing biological intelligence to that of synthetic intelligence, it's i
 1. Biological intelligence is built upon the paradigm of cellular replication
 2. Biological intelligence preferences energetic efficiency
 3. Biological intelligence seeks robustness and redundancy within its systems. 
+
+
+# Objective and Approach
+
+
+**Objective:** Create a principal framework for the modeling of an artificial general intelligence, one which approximates general human cognition.
+
+
+**Approach & Introductory Notes:** My approach to this was carried out via the behavioral observations of the general public, and then through the analytical study of those behaviors. Afterwards, I matched the corresponding neurological structure (and the functions therein) to that overlying, observed psychology. Ultimately, I narrowed down on seven broad systems which, when worked in tandem, may approximate general human cognition. 
+
+
+The reader should understand that, while dealing with these systems, remaining agnostic to the underlying substrate is of the utmost importance. As such, my “stopping point,” so to speak, for continued extrapolation was that of systems-level neuroscience, as continuing beyond this necessitates building a system upon bioelectric subprocesses. This is not to say that those subprocesses are unimportant (they are of great importance), nor that they shouldn’t be explored further (they should), only that they are not critical in the creation of a machine that reasons and behaves like that of a human.  
+
+
+From these seven systems one can extrapolate down into ever-finer detail, designing into a substrate of one's choosings, or they may extrapolate outward across large, complex inter-cognitive spaces (a focus in Part II of this paper). Part I will focus on the seven systems in and of themselves, which are the following:
+
+* [1] A **Compute Surface** from which they may process transitory memory (A general-purpose model architecture)
+
+* [2] Some form of **Archival Schema** in which transitory memory may be committed into long-term storage and, by extension, facilitate time-structured learning. (Means of continuous backpropagation)
+
+* [3] An **Attentional Guidance System (AGS)** to spool System 1 resources, thereby increasing the energetic efficiency of the broader machine. (Attentional governance and model recursion)
+
+* [4] A **Federated Locus of Control (FLC)** used for the monitoring and representation of lower-level embodied systems, reward function, and goal-generation (Embedded +/- Reward Circuit, goal generation, and lower-level system representation). Furthermore, the FLC requires a means by which it can interface with top-level compute resources (as depicted by System 1), this interface giving access to the following subroutines:
+
+* *  [5] A **Goal-directed Subsystem**  (For optimizing traversal paths in goal-defined behavior) 
+* *  [6] A **Memory-tuning Subsystem** (For resting-state manifold learning)
+
+* [7] **Scalability of Intelligent Systems.** (A mechanism for drop-in/drop-out networking, as well as intersystem auto-encoding functions). System 7 serves not only as the interfacing substrate for the FLC and System 1, but also interfaces agents to one another over inter-cognitive spaces by allowing for the following:
+
+* * [7a] _Behavioral State Exchange_ (as to allow for collective goal pursuit)
+
+* * [7b] _Distributed Computation_ (as a means to distribute tasks across an arbitrarily large body of agents)
+
+The reader should not be fooled by the ordering of the systems as depicted above. The ordering matters, yes, but it is not absolute. There is no ideal order. Instead, the variation of the systems gives rise to varying temperaments within the machine persona (a basis for personality, if you will), which then becomes changed by time and environment. In the case of the Homo sapien that structural ordering may be determined by energetic preferentialism (for example, by way of metabolic efficiency). However, with a machine on silicon, that ordering may be determined by processor cycles, or by a way of another similar process. 
+	
+It is important to emphasize that human cognition does not arise from any one of these systems in isolation, but rather through their interconnectedness and through their interactions. As such, there will be a number of  intersystem networks (three, to be specific) whose substructures lie within and between the seven broader systems. These networks will be discussed in Part I, when appropriate.
+
+Lastly, as students of neuroscience read through this they may be taken aback to the fact that systems like The Visual Network are seemingly omitted. Rest assured, they are not excluded because I find them unimportant. Rather, it is my experience that these systems tend to shape inspiration in the readership, drawing undo focus where that focus needn’t be. Still, I understand their importance, and as such will include a brief zeroth chapter labeled: Initial Input Vectors. Just know that this chapter will be written with the aspiring roboticist in mind, and that the bulk of this writing will be focused on what happens after pre-cortical processing, within the neocortex proper. 
+
