@@ -1,8 +1,5 @@
-#  On the Psychology of Self-Organizing Machines
-By D.M. Isom
+## Abstract
 
-
-**Abstract:**
 
 What is intelligence? In Simon and Binets’ 1916 paper, ‘Intelligence and its measurements,’ they elucidate us by providing the following: ‘That intelligence is one’s ability to adapt to one’s environment.’ But what does this mean, and what are the mechanisms that allow for such adaptability? 
 
