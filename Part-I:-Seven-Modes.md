@@ -85,3 +85,85 @@ It is important to emphasize that human cognition does not arise from any one of
 
 Lastly, as students of neuroscience read through this they may be taken aback to the fact that systems like The Visual Network are seemingly omitted. Rest assured, they are not excluded because I find them unimportant. Rather, it is my experience that these systems tend to shape inspiration in the readership, drawing undo focus where that focus needn’t be. Still, I understand their importance, and as such will include a brief zeroth chapter labeled: Initial Input Vectors. Just know that this chapter will be written with the aspiring roboticist in mind, and that the bulk of this writing will be focused on what happens after pre-cortical processing, within the neocortex proper. 
 
+
+
+# The Systems and their Working Definitions: 
+
+### Compute Surface:
+Possessing an awareness of transitory memory means having the ability to perceive and act upon one’s environmental stimuli. To do this, you need a decentralized network of general-purpose compute resources, highly networked, whereby each member is able to receive input, store model data, and output change upon its given environment. 
+
+
+**System [1]** is the foundation from which all other cognitive structures rely upon, and as such it includes some of the most well studied networks of the human brain. An incomplete list of these networks would include: the sensorimotor network, the visual network, the auditory network, and so forth. Functionally, these networks allow us to identify the world and when combined with an Archival system we are able to form recognition and, by extension, learn from experience. Most contemporary deep-learning architectures fall into this first systems category, with model types such as the convolutional node, transformers, and state space models being fine examples. 
+
+
+**Biological Homologue:**
+Broadly speaking, when talking about compute space within a human we are referring to the neocortex. However, should we wish to be more specific, we would draw our attention onto the neocortical column (which itself serves as the basic functional unit of the neocortex). The neocortical column is to the neocortex as the transformer is to an LLM.  
+
+### Data Archival Schema: 
+Within the context of this compound architecture (hereby referred to as the Seven Modes Architecture), learning may be achieved in one of two ways: (1) autonomically through a means of composite backpropagation at the Compute Surface level, or (2), deliberately, in a temporally-structured, linear fashion. This latter option is not dissimilar from a form of discrete supervised training (whereas the former is akin to continuous unsupervised methods).
+
+
+**System [2]** represents this second path, as it acts as the point of confluence into which all our transitory memories flow. Furthermore, it is the means by which we are able to store our data in a time-structured way. It is through systems 2’s timekeeping mechanisms we are able to form cognitive maps (ie: social maps, spatial maps, et cetera), but perhaps most importantly, this system acts as the indexing mechanism from which our machine might intelligibly draw upon the semantic representations (to be synonymous with tokens) as stored across the full breadth of the compute surface. 
+
+
+**Biological Homologue:**
+The Trisynaptic Circuit; more specifically: the entorhinal cortex, the dentate gyrus, the subiculum, and the hippocampus proper (with particular focus on CA1 and CA3). 
+
+
+### Attentional Guidance System (AGS): 
+For every cortico-cortical connection there exists a cortico-thalamic-cortical connection, such that the thalamus may serve as a mediator for all neocortical signaling.
+
+
+**System [3]** represents a means by which the compound system may direct attentional focus within the broad range of its overlying compute space, allowing for arbitrary recursion of transitory memory throughout that space. It should be noted that the AGS’s purpose is not to maximize transitory throughput, but rather it is to reduce it. As the name implies, the AGS is meant to attentionally direct task-specific flows towards the FLC’s head-unit, and into the data archival system., It accomplishes this by filtering out task-negative information. The AGS may be likened to a system's global context window.
+
+**Biological Homologue:**
+The thalamus (with special focus on the pulvinar, as well as the superior colliculus.).  
+
+
+
+### Federated Locus of Control (FLC): 
+The FLC (pronounced ‘fleece’) of a compound system is that underlying component which provides a means of goal-generation, thereby governing higher-order resources.
+
+
+**System [4]** is composed of several underlying functions, without which, the other compounding systems would be found to be without purpose and directionless in their aim. The FLC may have an arbitrary depth to its complexity (as we’ll soon discover in our continued reading), but broadly speaking, it must contain the following components: (1) a means by which to integrate with lower-level embodied systems, (2) a circuit by which both positive and negative reward may be established, and (3), an executive ‘head-unit’ that is responsible for identifying ‘frames of salience’ within the flow of transient memory. 
+
+
+**Biological Homologue:**
+Several structures within the broader limbic system, but most notably: the hypothalamus (with special emphasis on the lateral & medial hypothalamic nuclei), the medial forebrain bundle (MFB), the ventral tegmental area (VTA), the dorsal diencephalic conduction network (DDC - with particular emphasis on the habenula), as well as the amygdala. 
+
+
+
+### Goal-directed Subroutine: 
+While the compute surface is largely autonomic, there are a number of intelligent algorithms which live upon and work its topology.   
+
+
+**System [5]** is one such algorithm. The Goal-directed subroutine is an algorithm whose operational function is that of path-optimization and route planning. In other words, it problem solves. The reader should be mindful of the differences between ‘goal-genesis’ and ‘goal-execution.’ System 5 has no reward modeling function of its own, and thus possesses no underlying stimulus save that which is provided to it by the FLC system.    
+
+
+**Biological Homologue:**
+The Central Executive Network (CEN) - also known as the frontoparietal network. 
+
+
+### Memory-tuning Subroutine:
+As previously mentioned, there exist two intelligent algorithms embedded within the global compute space. The Goal-directed subroutine becomes active at time of inference, whereas the Memory-tuning subroutine is active at time of rest. 
+
+
+Therefore, **System [6]** represents a resting-state manifold learner. As a manifold learner, the Memory-tuning subroutine seeks to capture complex, nonlinear structures in the topological landscape, mapping high-dimensional information onto lower-dimensional planes. Put simply, it reduces nuanced complexity into something more easily generalized. This aids with system efficiency and helps to provide more accurate predictions in future work.  
+
+
+**Biological Homologue:**
+The Default Mode Network (DMN). 
+
+
+### Scalability of Intelligent Systems: 
+This last system is among the most complex and widest spanning of all the top-level structures. The purpose for external communication (aka scalability) is to communicate behavioral states between agents and to partake in distributed computation. In tandem, these two things allow for a kind of inter-cognitive synchronicity, allowing its members to form together, thereby creating a network of systems.
+
+
+**System [7]** represents the ability to communicate, both intracognitively and externally. It is what allows allomorphic signal processing to communicate up with high-order isomorphic space. It is the mechanism by which we are able to perceive the embodied state-data of others (aka emotion), and generalize into our own systems (social emotion). The nuances of System 7 are too numerous to list here, and as such I have dedicated the entirety of Part II to its exploration.   
+
+
+**Biological Homologue:**
+The cingulate cortex and the insula. The cingulate cortex acts as an intelligent auto-encoder, translating between FLC and Compute Surface signaling. It is through this layer of translation, in combination with the insula, that we are able to ‘abstract up’ biologically constrained communications, generalizing such information via neocortical computation. Additionally, these regions, when paired with the homologues as depicted in the FLC, give rise to the Salience Network, which, in turn, mediates the CEN and DMN activations. 
+
+
+
