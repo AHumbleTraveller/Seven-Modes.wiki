@@ -60,3 +60,5 @@ Interestingly enough, the negative reward circuit does not actually signal negat
 _[explore the dopaminergic reward pathways of the brain.]_
 
 _[WIP]_
+
+It is important to state that reinforcement-based learning as found within machines, much like in biology, reinforces NOT the outcome of a behavior, but rather the steps which led to the outcome. In this way, we can reinforce positive behavior (wherein the outcome was pleasurable), or we can reinforce aversive behavior (in situations where the outcome was displeasurable). Reinforcement-based learning will simply imprint the preceding actions of a given output into memory, thereby driving future action.    
